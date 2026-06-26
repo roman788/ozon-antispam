@@ -1,0 +1,14 @@
+{
+  "name": "ozon-antispam",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "DOM runtime for collecting Ozon seller-offer article IDs from product cards that may reuse a seller's content.",
+  "scripts": {
+    "ozon:collect": "node scripts/ozon_dom_runtime.mjs",
+    "ozon:login": "node scripts/open_ozon_pw_profile.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.56.0"
+  }
+}
